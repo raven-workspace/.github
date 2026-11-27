@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <img alt="Status: active development" src="https://img.shields.io/badge/status-active%20development-2a2a2a?labelColor=000000">
-  <img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-2a2a2a?labelColor=000000">
-  <img alt="Built with Tauri" src="https://img.shields.io/badge/built%20with-Tauri-2a2a2a?labelColor=000000">
+  <img alt="Status: active development" src="./assets/badges/status.svg">
+  <img alt="License: AGPL-3.0" src="./assets/badges/license.svg">
+  <img alt="Built with Tauri" src="./assets/badges/tauri.svg">
 </p>
 
 > [!NOTE]
