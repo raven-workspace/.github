@@ -27,9 +27,13 @@ Raven Workspace is a local-first desktop app for running offensive security enga
 
 ## Where it's headed
 
-1. **Built-in terminal:** command output goes straight into the engagement log.
-2. **Linux support, starting with Kali:** so the terminal runs where your tools are.
-3. **Extensions:** parsers, playbooks, and report templates.
+1. **Now, the core loop:** IDE layout and built-in terminal, Automatic Session Capture, Kali Linux and macOS, and the Community Edition release.
+2. **Next, reach your tools anywhere:** SSH terminal sessions, for tools in a VM or on another machine.
+   - **Pro:** report templates, branding and enterprise integrations, plus custom playbooks and checklists.
+3. **Later, make it yours:** built-in extensions (parsers, playbooks and report templates), a public plugin API for community plugins, and an exam mode that covers extensions.
+   - **Pro:** AI model connectors and team collaboration tools.
+4. **Last, tools on any host:** Windows support.
+   - **Pro:** Raven-managed tool containers, so a Kali toolkit runs on any OS.
 
 ## Repositories
 
