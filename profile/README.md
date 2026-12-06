@@ -8,7 +8,7 @@
 
 <p align="center">
   <img alt="Status: active development" src="./assets/badges/status.svg">
-  <img alt="License: AGPL-3.0" src="./assets/badges/license.svg">
+  <img alt="License: PolyForm Shield 1.0.0" src="./assets/badges/license.svg">
   <img alt="Built with Tauri" src="./assets/badges/tauri.svg">
 </p>
 
@@ -36,6 +36,10 @@ Raven Workspace is a local-first desktop app for running offensive security enga
 | Repo | What it is |
 | --- | --- |
 | [`raven`](https://github.com/raven-workspace/raven) | The Raven Workspace desktop app |
+
+## License
+
+Raven Workspace Community Edition is **source available** under the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0/). You can use it for anything, including paid client work, except building a product that competes with Raven Workspace.
 
 ## Get involved
 
